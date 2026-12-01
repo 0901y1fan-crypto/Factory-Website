@@ -1,346 +1,201 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Garmour Apparel</title>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
+  <title>Our Services | Garmour Apparel</title>
+  <meta name="description" content="From garment design and fabric sourcing to sampling, production and quality checks. One production partner for your collection.">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="why-garmour.css">
+  <script src="header.js" defer></script>
+  <script src="why-garmour.js" defer></script>
 </head>
-
 <body id="top">
+  <a class="skip-link" href="#services">Skip to our services</a>
   <header class="site-header">
     <a class="brand" href="#top">
       <img class="brand-logo" src="FactoryPics/logo.svg" alt="Garmour Apparel">
     </a>
-
     <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
-      <a href="#services">SERVICES</a>
-      <a href="#factory">FACTORY</a>
-      <a href="#quality">QUALITY</a>
-      <a href="#process">PROCESS</a>
+      <a href="#top">HOME</a>
+      <a href="#services">OUR SERVICES</a>
     </nav>
-
     <a class="quote-button" href="contact.html">CONTACT US</a>
-    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation"
-      aria-expanded="false">
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
       <span aria-hidden="true"></span>
       <span aria-hidden="true"></span>
       <span aria-hidden="true"></span>
     </button>
   </header>
+
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="FactoryPics/testimage.jpg" alt="Garment factory production floor">
-
+    <section class="hero hero-editorial" aria-labelledby="hero-title">
+      <img class="hero-image" src="EditorialImages/hero-worktable.webp" alt="" width="1672" height="941" fetchpriority="high">
       <div class="hero-content">
-        <h1 id="hero-title">
-          EVERY COLLECTION BEGINS WITH A DREAM
-        </h1>
-
-        <p class="hero-copy">
-          Your Trusted Singapore Apparel Production Partner
-        </p>
-
-        <a class="primary-action" href="contact.html">
-          CONTACT US
-        </a>
+        <h1 id="hero-title">EVERY COLLECTION BEGINS WITH A DREAM</h1>
+        <p class="hero-copy">Your Trusted Singapore Apparel Production Partner</p>
+        <a class="primary-action" href="contact.html">CONTACT US</a>
       </div>
     </section>
-    <section id="services" class="section services" aria-label="Services">
-      <div class="section-heading">
-        <p class="eyebrow">What we do</p>
 
-        <h2>Full-service garment manufacturing</h2>
-
-        <p>
-          A practical production partner for brands that need sampling,
-          bulk manufacturing, finishing, packing, and export support
-          under one roof.
-        </p>
+    <!-- Our Services, followed by the separate Why Garmour prototype. -->
+    <section class="services-section" aria-labelledby="services-title">
+      <div class="services-intro" id="services">
+        <h2 id="services-title">OUR SERVICES</h2>
+        <p class="services-description">Based in Singapore, Garmour Apparel offers premium apparel production services through our supply chain partners in China. We coordinate every stage, from design and fabric sourcing to sampling, manufacturing and quality checks. With dedicated client support from Singapore, we bring the process together so you can focus on your brand and bring your next collection to life.</p>
       </div>
 
-      <div class="service-grid">
-        <article class="service-card">
-          <span class="service-number">01</span>
-          <h3>Garment Development</h3>
-          <p>
-            Turn sketches, references, and tech packs into production-ready
-            samples with clear fabric and trim guidance.
-          </p>
-        </article>
+      <div class="services-layout">
+        <div class="service-column service-column-left">
+          <details class="service-item" id="service-design" name="apparel-services">
+            <summary aria-labelledby="service-title-1">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m7 25 2-7L23 4l5 5-14 14-7 2Zm3-8 5 5M21 6l5 5M5 29h23"/></svg>
+              <span class="service-title" id="service-title-1">Garment design</span>
+              <span class="service-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="service-detail-motion">
+              <div class="service-detail">
+                <p>Share the shapes, colours and details you’re drawn to, even if the design is still rough. We help define the silhouette and construction details before the design moves into pattern making.</p>
+                <div class="service-inline-visual" aria-hidden="true"></div>
+              </div>
+            </div>
+          </details>
+          <details class="service-item" id="service-sourcing" name="apparel-services">
+            <summary aria-labelledby="service-title-2">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M8 5h19v21H8a4 4 0 0 1 0-8h19M8 5a4 4 0 0 0-4 4v13M8 5v13m5-13v13m5-13v13m5-13v13M9 10h18M9 14h18"/></svg>
+              <span class="service-title" id="service-title-2">Fabric sourcing</span>
+              <span class="service-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="service-detail-motion">
+              <div class="service-detail">
+                <p>We help you compare fabrics for how they feel, hang and suit the garment. We also source matching trims, such as buttons or zips, so the materials work together within your budget.</p>
+                <div class="service-inline-visual" aria-hidden="true"></div>
+              </div>
+            </div>
+          </details>
+          <details class="service-item" id="service-sampling" name="apparel-services">
+            <summary aria-labelledby="service-title-3">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m10 4-6 5 3 7 4-2v14h15V14l4 2 2-7-8-5c0 6-10 6-10 0Z" transform="translate(-2 0)"/><path d="M16 12v3m0 3v3m0 3v2"/></svg>
+              <span class="service-title" id="service-title-3">Patterns &amp; sampling</span>
+              <span class="service-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="service-detail-motion">
+              <div class="service-detail">
+                <p>A pattern translates the design into pieces that can be cut and sewn. With a physical sample, you can review fit, proportions and construction, then flag what needs adjusting before approval.</p>
+                <div class="service-inline-visual" aria-hidden="true"></div>
+              </div>
+            </div>
+          </details>
+        </div>
 
-        <article class="service-card">
-          <span class="service-number">02</span>
-          <h3>Sampling</h3>
-          <p>
-            Fit samples, pre-production samples, grading, and revision
-            rounds before bulk production starts.
-          </p>
-        </article>
+        <div class="service-column service-column-right">
+          <details class="service-item" id="service-sewing" name="apparel-services">
+            <summary aria-labelledby="service-title-4">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="8" cy="23" r="4"/><circle cx="24" cy="23" r="4"/><path d="m11 20 14-16M21 20 7 4m8 11 2 2"/></svg>
+              <span class="service-title" id="service-title-4">Cut &amp; sew</span>
+              <span class="service-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="service-detail-motion">
+              <div class="service-detail">
+                <p>Our production partners cut the fabric to the approved patterns, then sew the pieces together. We coordinate with them so the details agreed during sampling carry into the production run.</p>
+                <div class="service-inline-visual" aria-hidden="true"></div>
+              </div>
+            </div>
+          </details>
+          <details class="service-item" id="service-finishing" name="apparel-services">
+            <summary aria-labelledby="service-title-5">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 5h12l13 13-11 11L4 15V5Z"/><circle cx="10" cy="11" r="2"/><path d="m17 16 5 5m-8-2 5 5"/></svg>
+              <span class="service-title" id="service-title-5">Branding &amp; finishing</span>
+              <span class="service-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="service-detail-motion">
+              <div class="service-detail">
+                <p>Decide where prints, embroidery and labels should go and how they should look on the garment. We coordinate the chosen branding and finishing details with our production partners.</p>
+                <div class="service-inline-visual" aria-hidden="true"></div>
+              </div>
+            </div>
+          </details>
+          <details class="service-item" id="service-quality" name="apparel-services">
+            <summary aria-labelledby="service-title-6">
+              <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M11 6H6v23h21V6h-5M12 3h9v6h-9V3Z"/><path d="m11 18 4 4 7-8"/></svg>
+              <span class="service-title" id="service-title-6">Quality checks</span>
+              <span class="service-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="service-detail-motion">
+              <div class="service-detail">
+                <p>Before packing, we review finished garments against the agreed measurements and sample details. The checks cover how the pieces are sewn together and the condition of the finishing.</p>
+                <div class="service-inline-visual" aria-hidden="true"></div>
+              </div>
+            </div>
+          </details>
+        </div>
 
-        <article class="service-card">
-          <span class="service-number">03</span>
-          <h3>Bulk Production</h3>
-          <p>
-            Cutting, sewing, finishing, ironing, packing, and shipment
-            coordination for repeatable output.
-          </p>
-        </article>
+        <div class="service-visual" aria-hidden="true"></div>
+      </div>
 
-        <article class="service-card">
-          <span class="service-number">04</span>
-          <h3>OEM / ODM</h3>
-          <p>
-            Private-label support for fashion brands, uniforms, activewear,
-            casualwear, and seasonal collections.
-          </p>
-        </article>
+      <div class="services-next-step">
+        <a href="contact.html">LET’S TALK ABOUT YOUR COLLECTION <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-    <section id="factory" class="section factory" aria-label="Factory gallery">
-      <div class="section-heading">
-        <p class="eyebrow">Our factory</p>
 
-        <h2>Well-equipped. Clean. Efficient.</h2>
-
-        <p>
-          Take a closer look at our production floor, industrial sewing
-          equipment, organized workstations, and the space behind
-          every garment we produce.
-        </p>
-      </div>
-
-      <div class="gallery">
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-        <figure class="gallery-item">
-          <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-            height="682" loading="lazy">
-        </figure>
-      </div>
-      <div class="factory-stats">
-        <div class="stat-card">
-          <strong class="stat-value">TBC</strong>
-          <span class="stat-label">Years of experience</span>
+    <section class="why-section" id="why-garmour" aria-labelledby="why-title">
+      <div class="why-inner">
+        <div class="why-heading">
+          <h2 id="why-title">WHY CHOOSE<br>GARMOUR APPAREL?</h2>
         </div>
 
-        <div class="stat-card">
-          <strong class="stat-value">TBC</strong>
-          <span class="stat-label">Workers</span>
-        </div>
+        <div class="why-grid">
+          <article class="why-card why-card-trust" data-reveal="left">
+            <img class="why-photo" src="EditorialImages/fabric-weave.webp" alt="" width="1672" height="941" loading="lazy">
+            <div class="why-photo-shade" aria-hidden="true"></div>
+            <div class="why-trust-content">
+              <span class="why-stat" aria-hidden="true">19<span class="why-stat-star">✳</span></span>
+              <div>
+                <h3>Established brands. <br>One trusted partner.</h3>
+                <p>Trusted by 19 established brands, with a considered approach to every collection and care in every detail.</p>
+              </div>
+            </div>
+          </article>
 
-        <div class="stat-card">
-          <strong class="stat-value">TBC</strong>
-          <span class="stat-label">Machines</span>
-        </div>
+          <article class="why-card why-card-experience" data-reveal="right">
+            <img class="why-photo" src="EditorialImages/seam-detail.webp" alt="" width="1122" height="1402" loading="lazy">
+            <div class="why-photo-shade" aria-hidden="true"></div>
+            <div class="why-experience-content">
+              <p class="why-since">MANUFACTURING EXPERIENCE SINCE</p>
+              <h3>2020<span>.</span></h3>
+              <p>Experienced manufacturing partners, with your production coordinated from Singapore.</p>
+            </div>
+          </article>
 
-        <div class="stat-card">
-          <strong class="stat-value">TBC</strong>
-          <span class="stat-label">Garments per month</span>
-        </div>
-      </div>
-    </section>
-    <section id="quality" class="section quality" aria-label="Quality control">
-      <div class="quality-copy">
-        <p class="eyebrow">Quality control</p>
+          <article class="why-card why-card-minimums" data-reveal="left">
+            <img class="why-photo" src="EditorialImages/swatch-study.webp" alt="" width="1122" height="1402" loading="lazy">
+            <div class="why-photo-shade" aria-hidden="true"></div>
+            <div class="why-minimum-number" aria-hidden="true">100<span>PIECES<br>PER STYLE</span></div>
+            <div class="why-minimum-copy">
+              <h3>A smaller start.<br>The same ambition.</h3>
+              <p>Start from 100 pieces per style, with mixed colours and sizes. Have a smaller run in mind? Let’s explore what’s possible.</p>
+            </div>
+          </article>
 
-        <h2>Careful checks. Consistent results.</h2>
-
-        <p>
-          From incoming materials to finished garments, we focus on
-          fabric quality, accurate measurements, consistent stitching,
-          and careful finishing.
-        </p>
-
-        <ul class="quality-list">
-          <li>Fabric and trim checks before cutting</li>
-          <li>Stitching checks during production</li>
-          <li>Measurement and finishing checks</li>
-          <li>Final inspection before packing</li>
-        </ul>
-      </div>
-
-      <div class="quality-visual">
-        <img src="FactoryPics/testimage.jpg" alt="Rows of sewing machines in a garment factory" width="1280"
-          height="682" loading="lazy">
-
-        <div class="quality-note">
-          <strong>From sample to shipment</strong>
-          <p>
-            Attention to detail throughout production helps maintain
-            consistent workmanship.
-          </p>
+          <article class="why-card why-card-guidance" data-reveal="right">
+            <img class="why-photo" src="EditorialImages/finishing-detail.webp" alt="" width="1122" height="1402" loading="lazy">
+            <div class="why-photo-shade" aria-hidden="true"></div>
+            <div class="why-guidance-copy">
+              <h3>Your first collection.<br>Your next chapter.</h3>
+              <p>Starting with an idea or arriving with a finished tech pack? We help designers at every level understand the process and take the next step.</p>
+            </div>
+          </article>
         </div>
       </div>
-    </section>
-    <section id="process" class="section process" aria-label="Production process">
-      <div class="section-heading">
-        <p class="eyebrow">How it works</p>
-
-        <h2>From enquiry to delivery.</h2>
-
-        <p>
-          A clear process keeps your project moving, from the first
-          conversation through sampling, production, and shipment.
-        </p>
-      </div>
-
-      <ol class="process-steps">
-        <li class="process-step">
-          <h3>Share your brief</h3>
-          <p>
-            Tell us about your designs, fabric preferences, quantities,
-            and target delivery date.
-          </p>
-        </li>
-
-        <li class="process-step">
-          <h3>Develop samples</h3>
-          <p>
-            Review samples to check the fit, materials, construction,
-            and finishing details.
-          </p>
-        </li>
-
-        <li class="process-step">
-          <h3>Approve the details</h3>
-          <p>
-            Confirm the final sample, specifications, pricing,
-            and production schedule.
-          </p>
-        </li>
-
-        <li class="process-step">
-          <h3>Start production</h3>
-          <p>
-            Move into bulk manufacturing with checks throughout
-            cutting, sewing, and finishing.
-          </p>
-        </li>
-
-        <li class="process-step">
-          <h3>Inspect and ship</h3>
-          <p>
-            Check the finished garments, prepare the packaging,
-            and arrange shipment.
-          </p>
-        </li>
-      </ol>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div>
-      <strong>Guangzhou Garment Manufacturing</strong>
-      <p>OEM / ODM apparel manufacturing.</p>
-    </div>
-
-    <p>
-      &copy; 2026 Guangzhou Garment Manufacturing.
-    </p>
-
-    <a href="#top">Back to top</a>
+    <div><strong>Garmour Apparel</strong><p>Garment sourcing and production support.</p></div>
+    <p>&copy; 2026 Garmour Apparel.</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
-  <script>
-    const header = document.querySelector(".site-header");
-    const hero = document.querySelector(".hero");
-
-    function updateHeaderBackground() {
-      const heroBottom = hero.getBoundingClientRect().bottom;
-      const headerHeight = header.offsetHeight;
-
-      const overHero = heroBottom > headerHeight;
-
-      header.classList.toggle("over-hero", overHero);
-    }
-
-    window.addEventListener("scroll", updateHeaderBackground, {
-      passive: true
-    });
-
-    window.addEventListener("resize", updateHeaderBackground);
-    window.addEventListener("load", updateHeaderBackground);
-
-    updateHeaderBackground();
-    const menuButton = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".nav-links");
-
-    function setMenuOpen(open) {
-      header.classList.toggle("menu-open", open);
-
-      menuButton.setAttribute("aria-expanded", String(open));
-
-      menuButton.setAttribute(
-        "aria-label",
-        open ? "Close navigation menu" : "Open navigation menu"
-      );
-
-      if (open) {
-        navigation.querySelector("a").focus();
-      }
-    }
-
-    menuButton.addEventListener("click", () => {
-      const currentlyOpen =
-        menuButton.getAttribute("aria-expanded") === "true";
-
-      setMenuOpen(!currentlyOpen);
-    });
-
-    navigation.addEventListener("click", (event) => {
-      if (event.target.closest("a")) {
-        setMenuOpen(false);
-      }
-    });
-
-    document.addEventListener("keydown", (event) => {
-      if (
-        event.key === "Escape" &&
-        header.classList.contains("menu-open")
-      ) {
-        setMenuOpen(false);
-        menuButton.focus();
-      }
-    });
-
-    window.matchMedia("(max-width: 1200px)")
-      .addEventListener("change", () => {
-        setMenuOpen(false);
-      });
-  </script>
 </body>
-
 </html>
