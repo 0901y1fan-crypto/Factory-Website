@@ -90,11 +90,23 @@
 }
 
 .why-stat-star {
+  --star-size: 24px;
   position: absolute;
-  top: -16px;
+  top: -12px;
   right: -10px;
-  font-size: 32px;
-  font-weight: 400;
+  width: var(--star-size);
+  height: var(--star-size);
+  background:
+    linear-gradient(currentColor, currentColor) center / 100% 1.5px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1.5px 100% no-repeat;
+}
+
+.why-stat-star::after {
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  transform: rotate(45deg);
+  content: '';
 }
 
 .why-trust-content h3 {
@@ -278,8 +290,8 @@
   }
 
   .why-stat-star {
+    --star-size: 18px;
     right: -6px;
-    font-size: 24px;
   }
 
   .why-minimum-number {
