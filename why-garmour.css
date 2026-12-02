@@ -58,13 +58,17 @@
   letter-spacing: 0;
 }
 
-.why-card p {
+.why-card p,
+.why-minimum-number span {
   margin: 0;
-  font-size: 14px;
+  color: #eee5dc;
+  font-size: 16px;
+  font-weight: 400;
   line-height: 1.8;
+  letter-spacing: 0.02em;
 }
 
-/* Woven texture frames the brand trust card. */
+/* Garment pattern archive frames the brand trust card. */
 .why-card-trust {
   grid-column: span 7;
 }
@@ -97,12 +101,7 @@
   font-size: clamp(25px, 2.2vw, 32px);
 }
 
-.why-trust-content p {
-  color: #eee5dc;
-  font-size: 13px;
-}
-
-/* A seam detail illustrates the craft behind production. */
+/* Fabric rolls illustrate the materials behind production. */
 .why-card-experience {
   grid-column: span 5;
 }
@@ -126,16 +125,28 @@
   background: linear-gradient(90deg, rgba(24, 17, 13, 0.78), rgba(24, 17, 13, 0.56) 62%, rgba(24, 17, 13, 0.30));
 }
 
+.why-card-trust .why-photo {
+  object-position: center 17%;
+}
+
 .why-card-trust .why-photo-shade {
-  background: rgba(24, 17, 13, 0.62);
+  background: rgb(0 0 0 / 60%);
 }
 
 .why-card-experience .why-photo {
-  object-position: center 40%;
+  object-position: center 68%;
+}
+
+.why-card-experience .why-photo-shade {
+  background: linear-gradient(90deg, rgb(0 0 0 / 72%), rgb(0 0 0 / 60%) 62%, rgb(0 0 0 / 35%));
 }
 
 .why-card-guidance .why-photo {
   object-position: 65% center;
+}
+
+.why-card-guidance .why-photo-shade {
+  background: linear-gradient(90deg, rgb(0 0 0 / 70%), rgb(0 0 0 / 60%) 68%, rgb(0 0 0 / 40%));
 }
 
 .why-experience-content {
@@ -144,7 +155,7 @@
 
 .why-experience-content .why-since {
   margin-bottom: 6px;
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.16em;
 }
 
@@ -156,14 +167,14 @@
   letter-spacing: -0.03em;
 }
 
-.why-experience-content h3 span {
-  color: #deaa91;
-}
-
 /* Keep the order quantity visually prominent. */
 .why-card-minimums {
   grid-column: span 5;
   gap: 24px;
+}
+
+.why-card-minimums .why-photo-shade {
+  background: rgb(0 0 0 / 60%);
 }
 
 .why-minimum-number {
@@ -177,37 +188,22 @@
   letter-spacing: -0.04em;
 }
 
-.why-minimum-number span {
-  font-size: 10px;
-  font-weight: 600;
-  line-height: 1.8;
-  letter-spacing: 0.08em;
-}
-
 .why-minimum-copy h3 {
   font-size: clamp(26px, 2.2vw, 32px);
 }
 
-.why-minimum-copy p {
-  color: #eee5dc;
-}
-
-/* A finishing detail accompanies the designer support card. */
+/* A dress form accompanies the designer support card. */
 .why-card-guidance {
   grid-column: span 7;
-}
-
-.why-guidance-copy {
-  max-width: 380px;
+  container-type: inline-size;
 }
 
 .why-guidance-copy h3 {
-  font-size: clamp(30px, 3vw, 44px);
+  font-size: min(clamp(30px, 3vw, 44px), 10cqi);
 }
 
 .why-guidance-copy p {
   max-width: 33ch;
-  color: #eee5dc;
 }
 
 /* Content is visible by default, including when JavaScript is unavailable. */
@@ -290,8 +286,12 @@
     font-size: 116px;
   }
 
+  .why-card-guidance .why-photo-shade {
+    background: rgb(0 0 0 / 60%);
+  }
+
   .why-guidance-copy h3 {
-    font-size: 34px;
+    font-size: min(34px, 10cqi);
   }
 
   .why-guidance-copy p {
@@ -314,7 +314,4 @@
     font-size: 104px;
   }
 
-  .why-minimum-number span {
-    font-size: 9px;
-  }
 }

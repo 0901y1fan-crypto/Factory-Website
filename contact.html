@@ -7,6 +7,7 @@
 
   <title>Contact Us | Garmour Apparel</title>
 
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
 
@@ -24,6 +25,7 @@
     <nav id="primary-navigation" class="nav-links" aria-label="Primary navigation">
       <a href="index.html">HOME</a>
       <a href="index.html#services">OUR SERVICES</a>
+      <a href="index.html#faq">FAQ</a>
     </nav>
 
     <a class="quote-button" href="contact.html" aria-current="page">CONTACT US</a>
@@ -35,13 +37,19 @@
     </button>
   </header>
   <main class="contact-main">
-    <h1>TELL US ABOUT YOUR NEXT COLLECTION</h1>
+    <h1 id="contact-title" tabindex="-1">TELL US ABOUT YOUR NEXT COLLECTION</h1>
 
     <p>
       Share your ideas, designs, or questions.
       We’ll help you explore the next steps.
     </p>
-    <form class="enquiry-form">
+    <form
+      class="enquiry-form"
+      action="https://usebasin.com/f/096de148ff8e"
+      method="POST"
+      enctype="multipart/form-data"
+      accept-charset="UTF-8"
+    >
       <div class="enquiry-field">
         <label for="enquiry-email">Email</label>
 
@@ -118,20 +126,39 @@
         </p>
         <p class="enquiry-error" id="enquiry-file-error" role="alert"></p>
       </div>
-      <button class="enquiry-submit" type="submit" disabled>
+      <p class="enquiry-privacy" id="enquiry-privacy">
+        We use your details and files to respond to your enquiry and prepare a quote.
+        We may share relevant details and files with production partners in China to assess your project.
+        Read our <a href="privacy.html">Privacy Policy</a>.
+      </p>
+      <button class="enquiry-submit" type="submit" aria-describedby="enquiry-privacy">
         SEND
       </button>
     </form>
-  </main>
-  <footer class="site-footer">
-    <div>
-      <strong>Garmour Apparel</strong>
-      <p>Garment sourcing and production support.</p>
+
+    <div id="enquiry-send-error" role="alert" hidden>
+      We couldn’t send your enquiry. Please try again.
     </div>
+  </main>
+  <div class="back-to-top">
+    <a href="#top" aria-label="Back to top">
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
 
-    <p>&copy; 2026 Garmour Apparel.</p>
+  <footer class="site-footer">
+    <a href="index.html">
+      <img class="footer-logo" src="FactoryPics/footer-wordmark.svg" alt="Garmour Apparel home" width="264" height="27">
+    </a>
 
-    <a href="#top">Back to top</a>
+    <address class="footer-contact">
+      <p>Blk 107 Potong Pasir Avenue 1<br>Singapore 350107</p>
+      <a href="mailto:radiantfashionf9@gmail.com">radiantfashionf9@gmail.com</a>
+    </address>
+
+    <a class="footer-privacy" href="privacy.html">Privacy Policy</a>
+
+    <p class="footer-company">Operated by RADIANT FASHION F9 PTE.LTD. (UEN 202602081R).</p>
   </footer>
   <script>
     const fileInput = document.querySelector("#enquiry-files");
@@ -162,6 +189,45 @@
       fileInput.setCustomValidity(message);
       fileInput.setAttribute("aria-invalid", String(message !== ""));
       fileError.textContent = message;
+    });
+
+    const enquiryForm = document.querySelector(".enquiry-form");
+    const submitButton = enquiryForm.querySelector(".enquiry-submit");
+    const contactTitle = document.querySelector("#contact-title");
+    const enquirySendError = document.querySelector("#enquiry-send-error");
+
+    enquiryForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (submitButton.disabled) {
+        return;
+      }
+
+      enquirySendError.hidden = true;
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending…";
+
+      try {
+        const response = await fetch(enquiryForm.action, {
+          method: enquiryForm.method,
+          headers: { Accept: "application/json" },
+          body: new FormData(enquiryForm),
+        });
+
+        if (!response.ok) {
+          throw new Error("Basin did not accept the enquiry.");
+        }
+
+        enquiryForm.reset();
+        enquiryForm.style.display = "none";
+        contactTitle.textContent = "THANKS! WE RECEIVED YOUR ENQUIRY";
+        contactTitle.focus();
+      } catch {
+        enquirySendError.hidden = false;
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Send";
+      }
     });
   </script>
 </body>
